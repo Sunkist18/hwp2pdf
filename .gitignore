@@ -1,0 +1,36 @@
+# --- secrets ---
+.env
+.env.*
+!.env.example
+
+# --- python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- tooling / editor ---
+.claude/
+.idea/
+.vscode/
+*.swp
+
+# --- os junk ---
+.DS_Store
+Thumbs.db
+
+# --- local test fixtures / outputs ---
+# 입력 HWP와 변환 결과는 커밋하지 않는다. 사내 문서 유출 방지.
+# 공개 가능한 테스트 픽스처는 tests/fixtures/ 에 별도 추가.
+sample.hwp
+sample.hwpx
+sample.pdf
+*.pdf

@@ -1,0 +1,22 @@
+[project]
+name = "hwp2pdf"
+version = "0.1.0"
+description = "HWP to PDF converter via Hancom Docs web API"
+requires-python = ">=3.11"
+dependencies = [
+    "typer>=0.12",
+    "httpx>=0.27",
+    "python-dotenv>=1.0",
+    "rich>=13.0",
+    "playwright>=1.47",
+]
+
+[project.scripts]
+hwp2pdf = "hwp2pdf.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hwp2pdf"]
